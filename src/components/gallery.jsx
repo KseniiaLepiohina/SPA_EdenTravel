@@ -44,20 +44,6 @@ const handleScroll = () => {
   setSlide(currentIndex);
 };
 
-// const scrollToSlide = (index) => {
-//   if (isMobile) {
-//     const width = carouselRef.current.offsetWidth;
-//     carouselRef.current.scrollTo({
-//       left: width * index,
-//       behavior: "smooth",
-//     });~
-//   } else {
-//     setSlide(index);
-//   }
-// };
-
-
-  /*Gallery show */
 
   return (
     <section style={{ display: "flex", flexDirection: "column" }}>
