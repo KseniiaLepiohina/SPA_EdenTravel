@@ -1,7 +1,6 @@
-import React, { useState, useEffect } from "react";
-import stories from "../DB/testimonial.json";
-import left from "../assets/Arrowleft.svg";
-import right from "../assets/Arrowright.svg";
+import { useState, useEffect } from "react";
+import { Icon } from "@iconify/react";
+import stories from '../DB/testimonial.json'
 
 export default function Testimonial() {
   const [slide, setSlide] = useState(0);
@@ -38,10 +37,22 @@ export default function Testimonial() {
       <section className="testimonials">
         <section className="arrows">
           <button onClick={handlePrev} className="left">
-            <img src={left} alt="previous" />
+            <Icon
+              icon={"stash:arrow-left-light"}
+              heigh={24}
+              width={24}
+              color="#ffffffff"
+              aria-label="previous testimonial"
+            />
           </button>
           <button onClick={handleNext} className="right">
-            <img src={right} alt="next" />
+            <Icon
+              icon={"stash:arrow-right-light"}
+              heigh={24}
+              width={24}
+              color="#ffffffff"
+              aria-label="next testimonial"
+            />
           </button>
         </section>
 

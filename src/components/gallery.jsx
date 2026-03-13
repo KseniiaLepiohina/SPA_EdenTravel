@@ -1,8 +1,6 @@
-import React, { useState,useEffect,useRef } from "react";
-
-import left from "../assets/Arrowleft.svg";
-import right from "../assets/Arrowright.svg";
+import { useState,useEffect,useRef } from "react";
 import gallery from "../DB/Gallery.json";
+import { Icon } from "@iconify/react/dist/iconify.js";
 
 export default function Gallery() {
 
@@ -50,10 +48,22 @@ const handleScroll = () => {
       <section className="testimonials">
         <section className="arrows">
           <button onClick={handlerPrevStory} className="left">
-            <img src={left} alt="previous testimonial" />
+            <Icon
+            icon={"stash:arrow-left-light"}
+            heigh={24}
+            width={24}
+            color="#ffffffff"
+            aria-label="previous testimonial"
+            />
           </button>
           <button className="right" onClick={handlerNextStory}>
-            <img src={right} alt="next testimonial" />
+             <Icon
+            icon={"stash:arrow-right-light"}
+            heigh={24}
+            width={24}
+            color="#ffffffff"
+            aria-label="next testimonial"
+            />
           </button>
         </section>
 
@@ -82,6 +92,7 @@ const handleScroll = () => {
             >
               <h1>{gallery_item.city}</h1>
               <section className="gallery_item">
+              
                 <img src={gallery_item.flag} alt={gallery_item.city} />
                 <h4>
                   <strong>{gallery_item.country}</strong>

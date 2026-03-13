@@ -1,10 +1,5 @@
-import React from "react";
-import fcb from "../assets/facebook.svg";
-import instgrm from "../assets/instagram.svg";
-import twt from "../assets/twitter.svg";
-
-import yt from "../assets/youtube.svg";
 import logo from "../assets/logo.svg";
+import { Icon } from "@iconify/react";
 
 export default function Footer() {
   return (
@@ -28,26 +23,40 @@ export default function Footer() {
             <ul>Follow us on</ul>
             <section className="follow">
               <li>
-                <img
-                 src={fcb} 
-                 alt="facebook" 
-                 loading="lazy"
-                 />
+                <Icon
+                icon="ic:baseline-facebook"
+                color="#17C3B2"
+                height={24}
+                width={24}
+                aria-label="facebook"
+                />
               </li>
               <li>
-                <img src={instgrm} alt="instagram"
-                 loading="lazy"
-                  />
+                 <Icon
+                icon="mdi:instagram"
+                color="#17C3B2"
+                height={24}
+                width={24}
+                aria-label="instagram"
+                />
               </li>
               <li>
-                <img src={twt} alt="twitter" 
-                 loading="lazy"
-                 />
+                <Icon
+                icon="ri:twitter-x-fill"
+                color="#17C3B2"
+                height={24}
+                width={24}
+                aria-label="twitter"
+                />
               </li>
               <li>
-               
-                <img src={yt} alt="youtube"
-                 loading="lazy"
+              
+                <Icon
+                icon="mdi:youtube"
+                color="#17C3B2"
+                height={24}
+                width={24}
+                aria-label="youtube"
                 />
               </li>
             </section>
